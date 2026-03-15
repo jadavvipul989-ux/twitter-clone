@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-black text-white;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2f3336;
+  border-radius: 4px;
+}
+
+.tweet-action-btn {
+  @apply flex items-center gap-1.5 text-gray-500 hover:text-blue-400 transition-colors text-sm cursor-pointer;
+}
+
+.tweet-action-btn svg {
+  font-size: 1.1rem;
+}
+
+.nav-link {
+  @apply flex items-center gap-4 text-xl px-4 py-3 rounded-full hover:bg-white/10 transition-colors w-fit;
+}
+
+.sidebar-card {
+  @apply bg-[#16181c] rounded-2xl p-4;
+}
